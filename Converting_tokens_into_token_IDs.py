@@ -91,5 +91,6 @@ text = """"It's the last he painted, you know,"
 ids = tokenizer.encode(text)
 print("Encoded IDs:", ids)
 
+
 decoded = tokenizer.decode(ids)
 print("Decoded text:", decoded)
