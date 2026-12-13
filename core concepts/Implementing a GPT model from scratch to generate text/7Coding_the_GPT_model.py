@@ -198,6 +198,7 @@ print("batch:\n", batch)
 print("batch.shape:", batch.shape)
 print()
 
+
 torch.manual_seed(123)
 model = GPTModel(GPT_CONFIG_124M)
 out = model(batch)
