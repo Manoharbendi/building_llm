@@ -1,6 +1,21 @@
+import importlib.util
+from pathlib import Path
+
 import torch
 import tiktoken
-from previous_chapters import GPTModel, generate_text_simple
+
+# Load 1previous_chapters.py via importlib because Python module names cannot start with a digit
+_spec = importlib.util.spec_from_file_location(
+    "previous_chapters",
+    Path(__file__).with_name("1previous_chapters.py"),
+)
+if _spec is None or _spec.loader is None:
+    raise ImportError("Could not load 1previous_chapters.py")
+_previous_chapters = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_previous_chapters)
+
+GPTModel = _previous_chapters.GPTModel
+generate_text_simple = _previous_chapters.generate_text_simple
 
 
 # =========================================================
