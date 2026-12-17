@@ -214,5 +214,6 @@ print(f"Total parameters:                {total_params:,}")
 total_params_gpt2 = total_params - sum(p.numel() for p in model.out_head.parameters())
 print(f"Total parameters (no out_head):  {total_params_gpt2:,}")
 
+
 print(f"Token embedding params:          {model.tok_emb.weight.numel():,}")
 print(f"Output head params:              {model.out_head.weight.numel():,}")
