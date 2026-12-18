@@ -106,4 +106,5 @@ You don't simply stack single-headed attention blocks one after another to creat
 
 Your overall approach is correct. Just remember this important relationship:
 
+
 > **Q, K, V are calculated inside each attention head, and multiple attention heads together form multi-head attention.**
